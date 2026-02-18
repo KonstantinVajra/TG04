@@ -1,0 +1,3 @@
+# config.py
+
+BOT_TOKEN = "7748140342:AAEFOaI2ecKC12t6dAC-gzVJTXDt6IugIYc"
